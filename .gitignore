@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Скомпільовані ресурси (для автодеплою)
+dist/
+mix-manifest.json
+
+# Файли конфігурацій редакторів та ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Локальні змінні середовища (якщо колись додасте)
+.env
